@@ -1,0 +1,31 @@
+Start testing: Dec 03 20:05 EST
+----------------------------------------------------------
+2/4 Testing: p3_tool_loop
+2/4 Test: p3_tool_loop
+Command: "/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build/test_loop"
+Directory: /mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build
+"p3_tool_loop" start time: Dec 03 20:05 EST
+Output:
+----------------------------------------------------------
+[PASS] loop_model_tool_model_without_user_turn
+[PASS] loop_escape_attempt_is_an_error_not_a_crash
+[PASS] loop_chained_tool_rounds
+[PASS] loop_tool_step_limit
+[PASS] loop_without_registry_is_p2_behavior
+[PASS] loop_sentinel_wins_over_tool_call
+[PASS] loop_client_error
+[PASS] loop_system_message_lists_tools
+[PASS] loop_transcript_round_trip_with_tools
+
+---- summary ----
+  loop           9 /   9
+  TOTAL          9 /   9
+<end of output>
+Test time =   0.08 sec
+----------------------------------------------------------
+Test Passed.
+"p3_tool_loop" end time: Dec 03 20:05 EST
+"p3_tool_loop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 03 20:05 EST

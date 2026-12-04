@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Site BuildName="(empty)"
+	BuildStamp="20261203-2327-Experimental"
+	Name="(empty)"
+	Generator="ctest-4.2.3"
+	CompilerName=""
+	CompilerVersion=""
+	OSName="Linux"
+	Hostname="DESKTOP-3V9BE5N"
+	OSRelease="6.18.58.1-microsoft-standard-WSL2"
+	OSVersion="#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026"
+	OSPlatform="x86_64"
+	Is64Bits="1"
+	VendorString="AuthenticAMD"
+	VendorID="Advanced Micro Devices"
+	FamilyID="25"
+	ModelID="33"
+	ModelName="AMD Ryzen 7 5800X 8-Core Processor"
+	ProcessorCacheSize="512"
+	NumberOfLogicalCPU="16"
+	NumberOfPhysicalCPU="8"
+	TotalVirtualMemory="4096"
+	TotalPhysicalMemory="15949"
+	LogicalProcessorsPerPhysical="2"
+	ProcessorClockFrequency="3792.89"
+	>
+	<Testing>
+		<StartDateTime>Dec 03 20:05 EST</StartDateTime>
+		<StartTestTime>1796346310</StartTestTime>
+		<TestList>
+			<Test>./p3_tool_loop</Test>
+		</TestList>
+		<Test Status="passed">
+			<Name>p3_tool_loop</Name>
+			<Path>.</Path>
+			<FullName>./p3_tool_loop</FullName>
+			<FullCommandLine>/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build/test_loop</FullCommandLine>
+			<Results>
+				<NamedMeasurement type="numeric/double" name="Execution Time">
+					<Value>0.0815381</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="numeric/double" name="Processors">
+					<Value>1</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Completion Status">
+					<Value>Completed</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Command Line">
+					<Value>/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build/test_loop</Value>
+				</NamedMeasurement>
+				<NamedMeasurement type="text/string" name="Environment">
+					<Value>#CTEST_RESOURCE_GROUP_COUNT=</Value>
+				</NamedMeasurement>
+				<Measurement>
+					<Value encoding="base64" compression="gzip">eJxlj0FqAzEMRfdzCl+gBLrrMvtCCskuFKF6RMZgW0aSU+b2tWdSWrdaGEv/S3q6vh3P53cXmQsknimCMcfH9zPYwtWgKglYlTxdf9lJPRYCNKNUDIICZiARFshsgOAFdRla/IIh07zvEK551kHf6mpUIIYUbNC+YYRuQU3WvrA8wwcteA8sg1cpW1vUL8gKfO/4fbTHGEegGJp1px4nrA0jQSJVvFHDUdNtxh9gwaxeQrt/O6cVwo76ME9PLZzWlFBW15PJba3uJ17cob9NuJwux9f/whdxwZWo====</Value>
+				</Measurement>
+			</Results>
+		</Test>
+		<EndDateTime>Dec 03 20:05 EST</EndDateTime>
+		<EndTestTime>1796346310</EndTestTime>
+		<ElapsedMinutes>0</ElapsedMinutes>
+	</Testing>
+</Site>

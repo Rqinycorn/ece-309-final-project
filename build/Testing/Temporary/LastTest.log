@@ -1,0 +1,165 @@
+Start testing: Dec 03 21:20 EST
+----------------------------------------------------------
+1/4 Testing: p2_regression
+1/4 Test: p2_regression
+Command: "/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build/test_p2"
+Directory: /mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build
+"p2_regression" start time: Dec 03 21:20 EST
+Output:
+----------------------------------------------------------
+[PASS] conv_empty
+[PASS] conv_append_and_order
+[PASS] conv_holds_tool_role
+[PASS] conv_range_for
+[PASS] conv_copy_is_deep
+[PASS] conv_move_steals
+[PASS] scan_clean_text
+[PASS] scan_every_split
+[PASS] scan_one_byte_at_a_time
+[PASS] scan_false_alarm
+[PASS] harness_turn_limit
+[PASS] harness_eof
+[PASS] harness_sentinel_halts_and_is_hidden
+[PASS] harness_transcript_round_trip
+
+---- summary ----
+  conv           6 /   6
+  harness        4 /   4
+  scan           4 /   4
+  TOTAL         14 /  14
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"p2_regression" end time: Dec 03 21:20 EST
+"p2_regression" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: p3_tool_loop
+2/4 Test: p3_tool_loop
+Command: "/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build/test_loop"
+Directory: /mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build
+"p3_tool_loop" start time: Dec 03 21:20 EST
+Output:
+----------------------------------------------------------
+[PASS] loop_model_tool_model_without_user_turn
+[PASS] loop_escape_attempt_is_an_error_not_a_crash
+[PASS] loop_chained_tool_rounds
+[PASS] loop_tool_step_limit
+[PASS] loop_without_registry_is_p2_behavior
+[PASS] loop_sentinel_wins_over_tool_call
+[PASS] loop_client_error
+[PASS] loop_system_message_lists_tools
+[PASS] loop_transcript_round_trip_with_tools
+
+---- summary ----
+  loop           9 /   9
+  TOTAL          9 /   9
+<end of output>
+Test time =   0.09 sec
+----------------------------------------------------------
+Test Passed.
+"p3_tool_loop" end time: Dec 03 21:20 EST
+"p3_tool_loop" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: final
+3/4 Test: final
+Command: "/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build/test_final"
+Directory: /mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build
+"final" start time: Dec 03 21:20 EST
+Output:
+----------------------------------------------------------
+[PASS] heap_pops_in_order
+[PASS] lru_evicts_least_recently_used
+[PASS] bst_remove_two_children
+[PASS] ctx_spec_example
+[PASS] pol_rate_limit_window_boundary
+[PASS] pol_chain_first_deny_stops_first_ask_wins
+[PASS] graph_order_and_cycle_message
+[PASS] index_ranking_and_ties
+[PASS] heap_empty_throws
+[PASS] heap_greater_makes_max_heap
+[PASS] heap_top_k_edge_cases
+[PASS] heap_top_k_matches_full_sort
+    top_k (k = 10) on 100000 numbers: 12.4649 ms
+    std::sort on 100000 numbers:      92.3145 ms
+[PASS] heap_top_k_timing_vs_sort
+[PASS] lru_get_refreshes_and_put_updates
+[PASS] lru_capacity_zero_and_one
+[PASS] lru_erase_head_middle_tail
+[PASS] lru_stats_and_clear
+[PASS] bst_remove_leaf_and_one_child
+[PASS] bst_remove_root_until_empty
+[PASS] bst_duplicate_rejected_and_in_order_sorted
+[PASS] bst_height_hand_drawn
+    height after ids 1..1000 in order: 1000
+    height after ids 1..1000 shuffled: 25
+[PASS] bst_height_sequential_vs_shuffled
+[PASS] bst_memory_store_recall_newer_wins_ties
+[PASS] ctx_protected_items_survive_over_budget
+[PASS] ctx_tools_first_then_oldest
+[PASS] ctx_fits_and_edge_cases
+[PASS] pol_allowlist_and_confirm
+[PASS] pol_argument_patterns
+[PASS] pol_rate_limit_zero_and_bounded_memory
+[PASS] pol_chain_empty_and_precedence
+[PASS] pol_nested_chain_keeps_leaf_name
+[PASS] pol_default_chain_from_main
+[PASS] graph_chain_and_basic_operations
+[PASS] graph_diamond_each_skill_once
+[PASS] graph_self_loop_and_cycles
+[PASS] graph_missing_requirement
+[PASS] graph_dependents_order
+[PASS] index_postings_once_per_document
+[PASS] index_empty_cases_and_repeated_words
+    100 docs: index 0.026495 ms/query, linear 4.68979 ms/query
+    1000 docs: index 0.07577 ms/query, linear 37.8812 ms/query
+    5000 docs: index 0.359565 ms/query, linear 186.587 ms/query
+[PASS] index_timing_vs_linear_search
+
+---- summary ----
+  bst            7 /   7
+  ctx            4 /   4
+  graph          6 /   6
+  heap           6 /   6
+  index          4 /   4
+  lru            5 /   5
+  pol            8 /   8
+  TOTAL         40 /  40
+<end of output>
+Test time =   5.26 sec
+----------------------------------------------------------
+Test Passed.
+"final" end time: Dec 03 21:20 EST
+"final" time elapsed: 00:00:05
+----------------------------------------------------------
+
+4/4 Testing: e2e
+4/4 Test: e2e
+Command: "/usr/bin/bash" "/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/tests/e2e/run_e2e.sh" "/mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter/build/miniharness"
+Directory: /mnt/c/Users/Admin-C/Desktop/wifecode/Final_starter
+"e2e" start time: Dec 03 21:20 EST
+Output:
+----------------------------------------------------------
+[PASS] e2e_context_demo
+[PASS] e2e_escape_attempt
+[PASS] e2e_greeting
+[PASS] e2e_malformed_calls
+[PASS] e2e_memory_demo
+[PASS] e2e_policy_demo
+[PASS] e2e_runaway
+[PASS] e2e_skills_demo
+[PASS] e2e_split_test
+[PASS] e2e_tools_demo
+[PASS] e2e_tools_list
+e2e: 11 / 11 passed
+<end of output>
+Test time =   1.45 sec
+----------------------------------------------------------
+Test Passed.
+"e2e" end time: Dec 03 21:20 EST
+"e2e" time elapsed: 00:00:01
+----------------------------------------------------------
+
+End testing: Dec 03 21:20 EST
